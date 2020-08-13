@@ -1,7 +1,7 @@
 ### Requirements:
 * [Discord API](https://github.com/Deathknife/sourcemod-discord)
 * [SMJansson](https://github.com/thraaawn/SMJansson/tree/master/bin) (`.dll` if windows and `.so` if linux server. Won't cause issues if you have both though)
-* [SteamWorks](https://github.com/KyleSanderson/SteamWorks/releases)
+* [SteamWorks](https://github.com/KyleSanderson/SteamWorks/releases) (`.dll` if windows and `.so` if linux server.)
 
 ### Optional requirements:
 * [CallAdmin](https://github.com/Impact123/CallAdmin)
