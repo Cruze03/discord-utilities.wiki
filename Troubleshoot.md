@@ -1,4 +1,3 @@
-# Troubleshoot
 Find your bug/error here before reporting!
 
 ### My BOT doesn't send messages in my verification channel
