@@ -8,5 +8,8 @@ Find your bug/error here before reporting!
 * Make sure you're increasing the value of `sm_du_server_id` as you're putting the plugin in a new server.
 * Re-check every server's `sm_du_server_id` value. Don't let more than one server have same value!
 
+### I followed all the steps but my BOT stays offline
+* Don't worry about that, it will still work. It stays offline!
+
 ### Players are getting verified but they don't get roles
 * Make sure BOT has access to the specific role that is being given when player gets verified.
