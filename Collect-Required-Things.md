@@ -1,6 +1,6 @@
 # How to get following things:
 
-## How to get verification/chat channel:
+## Verification/Chat channel ID:
 Go to "User Settings" and Search "Appearance".
 Scroll down until you find "Advanced" section and enable "Developer Mode".
 ![DEVMODE](https://cdn.discordapp.com/attachments/743391831147937843/743392781204062278/Appearance_DEVMode.jpg)
