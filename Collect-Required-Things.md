@@ -10,6 +10,7 @@ After that, go to your discord server and right click channel you want to get ID
 
 ## BOT Token
 `discordapp.com/developers/applications/me`
+![BOTTOKEN](https://cdn.discordapp.com/attachments/743391831147937843/743395045113069598/Bot_Token.jpg)
 
 ## Steam API Key
 `https://steamcommunity.com/dev/apikey`
