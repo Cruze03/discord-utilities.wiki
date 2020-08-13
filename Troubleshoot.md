@@ -1,5 +1,8 @@
 Find your bug/error here before reporting!
 
+### Discord server to Game server chat doesn't work
+* Make sure the BOT is having read and write(just in case) permissions in the channel.
+
 ### My BOT doesn't send messages in my verification channel
 * Make sure you have followed all the steps from [here](https://github.com/Cruze03/discord-utilities/wiki/Setting-Up-a-BOT-Account). Especially the last one.
 * Make sure the BOT is having read and write permissions in the verification channel.
