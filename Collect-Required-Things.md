@@ -18,4 +18,10 @@ After that, go to your discord server and right click channel you want to get ID
 ## GuildID
 Click on "Server Settings" and Search "Widget".
 The "Server ID" is the GuildID.
-![GUILDID](https://cdn.discordapp.com/attachments/743391831147937843/743391936722763786/GuildID.jpg).
+![GUILDID](https://cdn.discordapp.com/attachments/743391831147937843/743391936722763786/GuildID.jpg)
+
+## Webhook
+* Right click the channel you want the webhook of and select "Edit Channel".
+* Select "Integrations" option in the side panel.
+* Click on "Create Webhook" and then click "Copy Webhook URL".
+![WEBHOOK](https://cdn.discordapp.com/attachments/743391831147937843/743401517335183372/Webhook.jpg)
