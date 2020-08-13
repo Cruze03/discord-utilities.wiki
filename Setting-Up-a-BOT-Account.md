@@ -1,5 +1,5 @@
 # How to create a Discord app
-Link: discordapp.com/developers/applications/me
+Link: https://discordapp.com/developers/applications/me
 
 ## Step 1: Create App
 ![CREATEAPP](https://camo.githubusercontent.com/1c7df29c5b216efcc17b342dd3a066eacb4acbd7/68747470733a2f2f692e6779617a6f2e636f6d2f62353931616264386132383161653066323539623933373462383738356632302e676966)
