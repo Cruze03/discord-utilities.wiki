@@ -25,3 +25,7 @@ The "Server ID" is the GuildID.
 * Select "Integrations" option in the side panel.
 * Click on "Create Webhook" and then click "Copy Webhook URL".
 ![WEBHOOK](https://cdn.discordapp.com/attachments/743391831147937843/743401517335183372/Webhook.jpg)
+
+## RoleID
+If you want to get role id for setting "content" of specific webhook, just try to mention it and write an extra \ before it, so like \@Admin and the output will be similar to this: <@&697333844025671770>.
+Note: Remove letters which aren't number to the above method and copy it if you want to use it as verification roleid or Go to "Server Settings" > "Roles" and right click the role you want to set as verification roleid. Select "Copy ID"
