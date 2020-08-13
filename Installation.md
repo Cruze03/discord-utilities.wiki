@@ -1,5 +1,5 @@
 ### Requirements:
-* [Discord API](https://github.com/Deathknife/sourcemod-discord)
+* [Discord API](https://github.com/Cruze03/sourcemod-discord/blob/master/discord_api.smx)
 * [SMJansson](https://github.com/thraaawn/SMJansson/tree/master/bin) (`.dll` if windows and `.so` if linux server. Won't cause issues if you have both though)
 * [SteamWorks](https://github.com/KyleSanderson/SteamWorks/releases) (`.dll` if windows and `.so` if linux server.)
 
