@@ -12,4 +12,5 @@
 * Install [Requirements](https://github.com/Cruze03/discord-utilities/wiki/Installation#requirements) and [Optional requirements](https://github.com/Cruze03/discord-utilities/wiki/Installation#optional-requirements)
 * Put `discord_utilities.smx` and `discord_utilities.phrases.txt` in `addons/sourcemod/plugins` and `addons/sourcemod/translations` respectively.
 * Change map once. A config file named `discord-utilites.cfg` should be created in `cfg/sourcemod/discord-utilites.cfg`. Enter the details as you please!
+* Add a new section to the databases.cfg called 'du'. Both SQLite and MySQL supported!
 * Change map once again and Enjoy!~
