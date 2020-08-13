@@ -8,6 +8,9 @@ Find your bug/error here before reporting!
 * Make sure you're increasing the value of `sm_du_server_id` as you're putting the plugin in a new server.
 * Re-check every server's `sm_du_server_id` value. Don't let more than one server have same value!
 
+### My BOT is sending no message in response of player with "invalid code"/"invalid message" in verification channel
+* Make sure **one** of your server has server id as 1. This usually happens when none of your server has server id 1.
+
 ### I followed all the steps but my BOT stays offline
 * Don't worry about that, it will still work. It stays offline!
 
