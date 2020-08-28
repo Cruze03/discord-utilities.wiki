@@ -1,4 +1,4 @@
-Find your bug/error here before reporting!
+Find your bug/error here before reporting! **It is recommended that BOT has all access on your server!**
 
 ### Discord server to Game server chat doesn't work
 * Make sure the BOT is having read and write(just in case) permissions in the channel.
