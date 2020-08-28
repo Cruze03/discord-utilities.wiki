@@ -9,6 +9,7 @@ Find your bug/error here before reporting!
 
 ### My BOT is sending multiple messages in response of player in verification channel
 * Make sure you're increasing the value of `sm_du_server_id` as you're putting the plugin in a new server.
+* Make sure only **one** of your server has `sm_du_server_primary` as `1`.
 * Re-check every server's `sm_du_server_id` value. Don't let more than one server have same value!
 
 ### My BOT is sending no message in response of player with "invalid code"/"invalid message" in verification channel
