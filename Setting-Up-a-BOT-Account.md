@@ -43,4 +43,8 @@ ws.onopen = () => {
 
 ![INITBOT](https://camo.githubusercontent.com/1f103862d60eb758f3f8c6f5bfb25884bc371529/68747470733a2f2f692e6779617a6f2e636f6d2f37313630333735383836313634396561623339653439323437383432363033632e676966)
 
+## Bonus Step:
+After a discord update, you need to un-check these options incase they're checked as shown in screenshot below!
+![TROUBLESHOOT](https://cdn.discordapp.com/attachments/756189500828549271/812420179128352819/ss.jpg)
+
 Thanks to Zipcore for creating the page [here](https://gitlab.com/Zipcore/Kraken/wikis/how-to-create-discord-app), Deathknife for creating the page [here](https://github.com/Deathknife/sourcemod-discord/wiki/Setting-up-a-Bot-Account) and KillStr3aK for creating the page [here](https://github.com/KillStr3aK/discord-server-manager/wiki/Create-and-setup-bot)
