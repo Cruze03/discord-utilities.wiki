@@ -4,7 +4,7 @@ Find your bug/error here before reporting! **It is recommended that BOT has all 
 * Make sure the BOT is having read and write(just in case) permission(s) in the channel.
 
 ### My BOT doesn't send messages in my verification channel
-* Make sure you have followed all the steps from [here](https://github.com/Cruze03/discord-utilities/wiki/Setting-Up-a-BOT-Account). Especially the last one.
+* Make sure you have followed all the steps from [here](https://github.com/Cruze03/discord-utilities/wiki/Setting-Up-a-BOT-Account). Especially the second last and last one.
 * Make sure the BOT is having read and write permissions in the verification channel.
 
 ### My BOT is sending multiple messages in response of player in verification channel
@@ -19,5 +19,6 @@ Find your bug/error here before reporting! **It is recommended that BOT has all 
 * Don't worry about that, it will still work. It just likes to stay offline~
 
 ### Players are getting verified but they don't get roles
-* Make sure BOT has "Manage Roles" right.
+* Make sure BOT has "Manage Roles" permission.
 * Make sure BOT has access to the specific role that is being given when player gets verified.
+* Make sure BOT's role is above the role you're giving to players on verified.
