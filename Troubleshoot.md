@@ -15,6 +15,10 @@ Find your bug/error here before reporting! **It is recommended that BOT has all 
 ### My BOT is sending no message in response of player with "invalid code"/"invalid message" in verification channel
 * Make sure **one** of your server has server id as 1. This usually happens when none of your server has server id 1. And make sure **one** of your server has `sm_du_server_primary` as `1`.
 
+### **[discord_utilities.smx] kvResponse.GotoFirstSubKey() in APIWebResponse failed.** Keeps spamming in error logs
+* Make sure you have set the Steam API Key correct.
+* Make sure you have up to date version of SteamWorks.
+
 ### I followed all the steps but my BOT stays offline
 * Don't worry about that, it will still work. It just likes to stay offline~
 
