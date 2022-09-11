@@ -26,3 +26,7 @@ Find your bug/error here before reporting! **It is recommended that BOT has all 
 * Make sure BOT has "Manage Roles" permission.
 * Make sure BOT has access to the specific role that is being given when player gets verified.
 * Make sure BOT's role is above the role you're giving to players on verified.
+
+### Discord to Gameserver is sending blank message / Verification bot is not responding as it should
+* Make sure "Message Content Intent" is enabled.
+![Blank Message Fix](https://cdn.discordapp.com/attachments/734351118292877342/1016230908560425000/unknown.png)
